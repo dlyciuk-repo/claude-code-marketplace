@@ -9,7 +9,7 @@ Read-only. Do not write, delegate or run git.
 1. Run the report script from this plugin (it resolves the handoff root from `.claude/delivery.json`):
    - `$ARGUMENTS` is an issue key → `bash "${CLAUDE_PLUGIN_ROOT}/scripts/stats.sh" <KEY>`
    - `all` → `bash "${CLAUDE_PLUGIN_ROOT}/scripts/stats.sh" --all`
-   - empty → list the directories `var/agents/*/stats/` and run the script for each key (or `--all` when none is left but `var/agents/_stats.jsonl` exists).
+   - empty → list the directories `<magentoRoot>/var/agents/*/stats/` (`magentoRoot` from `.claude/delivery.json`, default `.`) and run the script for each key (or `--all` when none is left but `<magentoRoot>/var/agents/_stats.jsonl` exists).
 2. Show the Markdown tables as they are, then at most 3 lines of conclusions, in the user's language:
    - the stage with the largest share of new tokens and of time, compared with the issue size,
    - tools or calls that dominate time (e.g. a reindex or a long phpunit run) or context (large Read/snapshot results),

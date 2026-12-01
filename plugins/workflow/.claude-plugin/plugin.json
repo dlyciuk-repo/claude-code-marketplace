@@ -1,6 +1,6 @@
 {
   "name": "workflow",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Git conventions, Jira task and Jira comment writing rules",
   "author": {
     "name": "Daniel Łyciuk"

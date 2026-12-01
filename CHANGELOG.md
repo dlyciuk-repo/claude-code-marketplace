@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.8.1 — 2026-12-01
+
+Upgrade: `/plugin marketplace update daniel-marketplace`, `/plugin update delivery`, `/plugin update magento2`, `/plugin update workflow`, `/reload-plugins`. No `/delivery:init` needed.
+
+### Cleanup (delivery 1.8.1, magento2 1.3.1, workflow 1.3.1)
+- Removed files the changelog already listed as gone: `magento2/.mcp.json` (Playwright, 1.7.0), `workflow/.mcp.json` (Atlassian, 1.7.0) and `delivery/commands/deliver.md` (the old orchestrator under the same `/delivery:deliver` name as `skills/deliver`). `tests/render.sh` passes again.
+- `workflow:git-conventions`: payments added to the topics that require a `Security impact` section.
+- `magento2:verify-change`: standalone slug example no longer doubles the `QA-` prefix.
+- `magento2:module-readme`: writes the file and reports only its path (no conflicting "output only Markdown" rule); Composer installation section when the module has a package name.
+- `delivery:stats`: lists issues under `<magentoRoot>/var/agents`, not the project root.
+- `delivery:status`: no angle brackets in the description.
+
 ## 1.8.0 — 2026-11-20
 
 Upgrade: `/plugin marketplace update daniel-marketplace`, `/plugin update workflow`, `/plugin update delivery`, `/reload-plugins`. No `/delivery:init` needed.

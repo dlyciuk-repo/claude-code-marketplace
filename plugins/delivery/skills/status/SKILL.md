@@ -1,6 +1,6 @@
 ---
 name: status
-description: Show the state of the delivery pipeline for the current (or given) issue — stage, round, track, size and the status line of every handoff file — without changing anything. Use when the user asks "where is the pipeline", "status of <KEY>", or before resuming /delivery:deliver.
+description: Show the state of the delivery pipeline for the current (or given) issue — stage, round, track, size and the status line of every handoff file — without changing anything. Use when the user asks "where is the pipeline", "status of ISSUE-KEY", or before resuming /delivery:deliver.
 argument-hint: "[ISSUE-KEY] (default: all issues in var/agents)"
 ---
 Read-only. Do not write, delegate or run git.

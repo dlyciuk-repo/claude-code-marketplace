@@ -33,11 +33,12 @@ If some information is missing, skip it.
 ---
 
 ### Output Requirements
-- Output **only Markdown**
+- Write the documentation to `<module directory>/README.md` (or update it — see "Updating an existing README")
+- The file contains only the documentation: no notes to the user, no commentary about how it was generated
 - Use proper Markdown headings (`#`, `##`, `###`)
 - Include code blocks where applicable
 - Be concise but complete
-- Do NOT include explanations outside the documentation
+- In the chat, report only the file path and which sections were written or updated
 
 ---
 
@@ -55,7 +56,10 @@ Use the headings below in this order. **Include a section only when the module h
 - List of core features
 
 # Installation
+## Composer
+(Only when the module has a `composer.json` with a package name — use that name; do not invent one.)
 ## Manual Installation
+(Copy to `app/code/<Vendor>/<Module>`, then `bin/magento module:enable`, `setup:upgrade`, `cache:flush`.)
 
 # Configuration
 - Admin configuration paths

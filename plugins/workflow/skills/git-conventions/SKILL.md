@@ -87,4 +87,4 @@ Nothing else is permitted in the PR description.
 
 ### Exception
 
-PRs touching auth, secrets, encryption, logging/audit, backups, or access control MUST additionally include a `Security impact` section.
+PRs touching auth, secrets, encryption, payments, logging/audit, backups, or access control MUST additionally include a `Security impact` section.
