@@ -5,7 +5,7 @@ Claude Code plugin marketplace (local) for Magento 2 / Adobe Commerce / Mage-OS 
 ## Installation
 
 ```
-/plugin marketplace add https://github.com/dino6213221/claude-code-marketplace
+/plugin marketplace add https://github.com/dlyciuk-repo/claude-code-marketplace
 /plugin install magento2@daniel-marketplace
 /plugin install workflow@daniel-marketplace
 /plugin install delivery@daniel-marketplace
